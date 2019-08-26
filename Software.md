@@ -24,6 +24,8 @@ Comenzará a descargar e instalar paquetes. Cuando termine ejecutamos el siguien
 
 Se nos solicitará la instalación de diferentes paquetes adicionales y dependencias. Aceptamos 
 
+# Tutorial sobre R-Commander
+- https://conceptosclaros.com/tutorial-r-commander/ 
 
 # Recursos 
 - [Estadística Básica con R y R-Commander](http://knuth.uca.es/ebrcmdr). Universidad de Cadiz.
