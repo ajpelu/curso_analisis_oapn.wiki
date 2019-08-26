@@ -30,4 +30,4 @@ Se nos solicitará la instalación de diferentes paquetes adicionales y dependen
 # Recursos 
 - [Estadística Básica con R y R-Commander](http://knuth.uca.es/ebrcmdr). Universidad de Cadiz.
 - [Estadística básica con R-Commander](http://sae.saiblogs.inf.um.es/category/software/r/r-commander/). Universidad de Murcia.
-- [Tutorial instalación R-Commander](https://www.diversidadyunpocodetodo.com/r-commader-rcmdr-instalar-windows/
+- [Tutorial instalación R-Commander](https://www.diversidadyunpocodetodo.com/r-commader-rcmdr-instalar-windows/)
