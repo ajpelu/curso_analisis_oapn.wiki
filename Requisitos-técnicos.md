@@ -1,11 +1,11 @@
-En este tutorial^[1] te indicamos algunos recursos para trabajar con Rcomander. 
+En este tutorial[^1] te indicamos algunos recursos para trabajar con Rcomander. 
 
 En el curso utilizaremos R y R-Commander. 
 
-Sobre R. 
+## Sobre R 
 R es un lenguaje y entorno de programación especialmente indicado para el análisis estadístico y gráfico, que se distribuye bajo licencia GNU GPL  (software libre); es multiplataforma, estando disponible para los sistemas operativos Windows, Macintosh, Unix y GNU/Linux.  Probablemente, R sea la herramienta más potente en su campo, siendo su desarrollo responsabilidad del R Development Core Team en el que colaboran miles de personas de todo el mundo y de distintos ámbitos profesionales, entre los que destacan Universidades, Laboratorios y Centros de Investigación (The R Project for Statistical Computing).
 
-Sobre R-Commander 
+## Sobre R-Commander 
 Es una interfaz gráfica de R (quizá la mas popular). Utiliza el entorno gráfico Tcl/Tk y funciona perfectamente en las distribuciones GNU/Linux (Debian, Ubuntu, openSUSE, etc) y en Windows. Puede realizar un gran número de análisis estadísticos que satisfacen incluso a los usuarios más especializados, aunque también puede operar con módulos adicionales para estadística avanzada.
 
 R Commander no sólo permiten crear y trabajar sobre datos con el formato nativo de R, sino que también puede importar ficheros de otros muchos formatos provenientes de otros programas, incluido SPSS o Excel; los análisis están disponibles mediante un sistema de menús y cuadros de diálogo intuitivos y similares a las aplicaciones comerciales; existe una extensa documentación, mucha de ella en castellano; e introduce la programación de R, mostrando el código asociado a cada acción en los menús, por lo que se recomienda también como un buen método para aprender y profundizar en el lenguaje R.
@@ -33,4 +33,4 @@ Se nos solicitará la instalación de diferentes paquetes adicionales y dependen
 - [Estadística Básica con R y R-Commander](http://knuth.uca.es/ebrcmdr). Universidad de Cadiz.
 - [Estadística básica con R-Commander](http://sae.saiblogs.inf.um.es/category/software/r/r-commander/). Universidad de Murcia.
 
-^[1]: https://www.diversidadyunpocodetodo.com/r-commader-rcmdr-instalar-windows/
+[^1]: https://www.diversidadyunpocodetodo.com/r-commader-rcmdr-instalar-windows/
